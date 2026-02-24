@@ -1,0 +1,9 @@
+Wind Wave Period = periodo de tempo pra uma onda a outra onda, maior = ondas maiores, menor = ondas menores
+
+wave_height = altura da onda
+
+wave_direction = direcao da onda
+
+
+
+dicionario do surfista https://www.ukelele.com.br/p/dicionario-do-surf
